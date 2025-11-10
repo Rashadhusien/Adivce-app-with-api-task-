@@ -1,0 +1,85 @@
+:root {
+  --primary-color: hsl(150, 100%, 66%);
+  --secondary-color: hsl(193, 38%, 86%);
+  --blue-600: hsl(217, 19%, 38%);
+  --blue-900: hsl(217, 19%, 24%);
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.advice-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  padding: 2rem 2rem 4rem;
+  border-radius: 1rem;
+  background-color: var(--blue-900);
+  max-width: 420px;
+  text-align: center;
+}
+@media (max-width: 420px) {
+  .advice-box {
+    max-width: 100%;
+  }
+}
+
+.advice-number {
+  color: var(--primary-color);
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.advice {
+  font-size: 28px;
+  font-weight: bold;
+
+  color: var(--secondary-color);
+}
+
+.pattern {
+  background-image: url("/assets/pattern-divider-desktop.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: auto;
+  width: 100%;
+  height: 20px;
+}
+
+@media (max-width: 420px) {
+  .pattern {
+    background-image: url("/assets/pattern-divider-mobile.svg");
+  }
+}
+
+.btn {
+  border: none;
+  outline: none;
+  padding: 1rem;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--primary-color);
+  cursor: pointer;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  bottom: -55px;
+  left: 50%;
+  transition: all 0.3s ease-in-out;
+}
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.btn:hover {
+  box-shadow: 0 0 25px var(--primary-color);
+}
